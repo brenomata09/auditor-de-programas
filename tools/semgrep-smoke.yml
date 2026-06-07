@@ -1,0 +1,7 @@
+rules:
+  - id: python-subprocess-run
+    message: subprocess.run call found
+    severity: WARNING
+    languages:
+      - python
+    pattern: subprocess.run(...)

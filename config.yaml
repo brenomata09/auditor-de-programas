@@ -1,0 +1,18 @@
+tools:
+  gitleaks: "tools\\gitleaks.exe"
+  semgrep: "semgrep"
+  bandit: "bandit"
+
+semgrep:
+  rulesets:
+    - "p/default"
+    - "p/python"
+    - "p/owasp-top-ten"
+
+output:
+  reports_dir: "reports"
+  raw_outputs_dir: "storage/raw_outputs"
+
+block_on:
+  - "CRITICAL"
+  - "HIGH"
